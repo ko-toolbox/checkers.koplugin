@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 Releases before 1.2.0 were made by the original author (kbarni); this
 repository is a fork of https://github.com/kbarni/checkers.koplugin.
 
+## [1.5.4] - 2026-12-16
+
+### Changed
+- Picks up game-common 1.27.0: the game opens from SimpleUI's custom Quick
+  Actions (PluginBase:launch).
+
 ## [1.5.3] - 2026-12-15
 
 ### Changed
